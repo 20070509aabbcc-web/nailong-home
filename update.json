@@ -1,10 +1,12 @@
 {
- "version": 34,
- "name": "r34 — 游戏内下载更新",
- "url": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/tag/v0.9.33-netplay-r34",
- "apk": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r34/shinjuku_netplay_r34.apk",
- "notes": [
-  "更新改为游戏内下载，带进度条",
-  "下完点「安装」递给系统，另有浏览器直达兜底"
- ]
+  "version": 35,
+  "name": "r35",
+  "url": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/tag/v0.9.33-netplay-r35",
+  "apk": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r35/shinjuku_netplay_r35.apk",
+  "notes": [
+    "黑洞分镜缩小不挡人",
+    "黑洞改为吸附压杀，不再连击",
+    "宿傩蜘蛛之丝换成斩击蛛网",
+    "领域黑洞换吸积盘贴图"
+  ]
 }
