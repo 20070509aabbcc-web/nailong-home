@@ -1,1 +1,10 @@
-{"version": 32, "name": "r32", "url": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r32/shinjuku_r32.apk", "notes": ""}
+{
+ "version": 33,
+ "name": "r33 — 黑洞演出重做 + 长按修复",
+ "url": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/tag/v0.9.33-netplay-r33",
+ "notes": [
+  "长按领域键只触发黑洞，不再误放领域",
+  "黑洞演出重做：动作与领域分开、分镜全程、伤痕加重",
+  "虚星崩落领域特效重做：中央黑洞+碎石吸入"
+ ]
+}
