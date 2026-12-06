@@ -1,11 +1,10 @@
 {
-  "version": 38,
-  "name": "r38",
-  "url": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/tag/v0.9.33-netplay-r38",
-  "apk": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r38/shinjuku_netplay_r38.apk",
-  "apk2": "https://ghfast.top/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r38/shinjuku_netplay_r38.apk",
+  "version": 39,
+  "name": "r39",
+  "url": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/tag/v0.9.33-netplay-r39",
+  "apk": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r39/shinjuku_netplay_r39.apk",
+  "apk2": "https://ghfast.top/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r39/shinjuku_netplay_r39.apk",
   "notes": [
-    "更新下载大提速：5 路并行分片＋双源测速选快",
-    "分片失败/过慢自动换源，下载行显示实时速度"
+    "宿傩「蜘蛛之丝」特效改回原版（r35–r37 的重做全部撤销）"
   ]
 }
