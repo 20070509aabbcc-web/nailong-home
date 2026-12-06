@@ -1,11 +1,11 @@
 {
-  "version": 37,
-  "name": "r37",
-  "url": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/tag/v0.9.33-netplay-r37",
-  "apk": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r37/shinjuku_netplay_r37.apk",
-  "apk2": "https://ghfast.top/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r37/shinjuku_netplay_r37.apk",
+  "version": 38,
+  "name": "r38",
+  "url": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/tag/v0.9.33-netplay-r38",
+  "apk": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r38/shinjuku_netplay_r38.apk",
+  "apk2": "https://ghfast.top/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r38/shinjuku_netplay_r38.apk",
   "notes": [
-    "由基领域展开延长到抛媚眼，领域名落在媚眼上",
-    "宿傩蜘蛛之丝改用原版斩击素材刻网格＋裂地爆发"
+    "更新下载大提速：5 路并行分片＋双源测速选快",
+    "分片失败/过慢自动换源，下载行显示实时速度"
   ]
 }
