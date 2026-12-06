@@ -1,12 +1,11 @@
 {
-  "version": 36,
-  "name": "r36",
-  "url": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/tag/v0.9.33-netplay-r36",
-  "apk": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r36/shinjuku_netplay_r36.apk",
-  "apk2": "https://ghfast.top/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r36/shinjuku_netplay_r36.apk",
+  "version": 37,
+  "name": "r37",
+  "url": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/tag/v0.9.33-netplay-r37",
+  "apk": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r37/shinjuku_netplay_r37.apk",
+  "apk2": "https://ghfast.top/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r37/shinjuku_netplay_r37.apk",
   "notes": [
-    "由基领域展开换成涩谷救场名场面＋本人原声台词",
-    "宿傩蜘蛛之丝改为网格状斩击",
-    "更新下载加备用源自动切换＋失败原因显示"
+    "由基领域展开延长到抛媚眼，领域名落在媚眼上",
+    "宿傩蜘蛛之丝改用原版斩击素材刻网格＋裂地爆发"
   ]
 }
