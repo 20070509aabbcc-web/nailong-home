@@ -1,8 +1,11 @@
 {
-  "version": 41,
-  "name": "r41",
-  "url": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/tag/v0.9.33-netplay-r41",
-  "apk": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r41/shinjuku_netplay_r41.apk",
-  "apk2": "https://ghfast.top/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r41/shinjuku_netplay_r41.apk",
-  "notes": "修复在线更新下载速度衰减卡死：32分片双源并下，卡死自动换源重下、断点续下。"
+  "version": 42,
+  "name": "r42",
+  "url": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/tag/v0.9.33-netplay-r42",
+  "apk": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r42/shinjuku_netplay_r42.apk",
+  "apk2": "https://ghfast.top/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r42/shinjuku_netplay_r42.apk",
+  "notes": [
+    "修复局域网搜到房间点不进去：搜索中点房间直接加入",
+    "修复在线更新下载卡死：32分片双源并下、卡死换源重下"
+  ]
 }
