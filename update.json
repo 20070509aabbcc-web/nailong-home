@@ -1,13 +1,13 @@
 {
-  "version": 44,
-  "name": "r44",
-  "url": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/tag/v0.9.33-netplay-r44",
-  "apk": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r44/shinjuku_netplay_r44.apk",
-  "apk2": "https://ghfast.top/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r44/shinjuku_netplay_r44.apk",
-  "apk3": "https://gh-proxy.com/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r44/shinjuku_netplay_r44.apk",
-  "apk4": "https://ghproxy.net/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r44/shinjuku_netplay_r44.apk",
+  "version": 45,
+  "name": "r45",
+  "url": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/tag/v0.9.33-netplay-r45",
+  "apk": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r45/shinjuku_netplay_r45.apk",
+  "apk2": "https://ghfast.top/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r45/shinjuku_netplay_r45.apk",
+  "apk3": "https://gh-proxy.com/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r45/shinjuku_netplay_r45.apk",
+  "apk4": "https://ghproxy.net/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r45/shinjuku_netplay_r45.apk",
   "notes": [
-    "在线更新下载提速：16 连接四源并下、细流卡死自动换源",
-    "设置页新增手动「检查更新」，检查地址加备用"
+    "联机界面改单页：公网/局域网创建加入全在一页，点加入不再跳回上一页",
+    "联机延迟修复：技能按下即发、局域网输入延迟降到2帧，对战顶部有诊断小字"
   ]
 }
