@@ -1,10 +1,10 @@
 {
-  "version": 39,
-  "name": "r39",
-  "url": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/tag/v0.9.33-netplay-r39",
-  "apk": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r39/shinjuku_netplay_r39.apk",
-  "apk2": "https://ghfast.top/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r39/shinjuku_netplay_r39.apk",
+  "version": 40,
+  "name": "r40",
+  "url": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/tag/v0.9.33-netplay-r40",
+  "apk": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r40/shinjuku_netplay_r40.apk",
+  "apk2": "https://ghfast.top/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r40/shinjuku_netplay_r40.apk",
   "notes": [
-    "宿傩「蜘蛛之丝」特效改回原版（r35–r37 的重做全部撤销）"
+    "新增「2.5D 模式」：上下键纵深走位，错位可躲近战与投射物，领域必中不变；经典模式不变"
   ]
 }
