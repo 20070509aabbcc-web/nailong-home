@@ -1,10 +1,8 @@
 {
-  "version": 40,
-  "name": "r40",
-  "url": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/tag/v0.9.33-netplay-r40",
-  "apk": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r40/shinjuku_netplay_r40.apk",
-  "apk2": "https://ghfast.top/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r40/shinjuku_netplay_r40.apk",
-  "notes": [
-    "新增「2.5D 模式」：上下键纵深走位，错位可躲近战与投射物，领域必中不变；经典模式不变"
-  ]
+  "version": 41,
+  "name": "r41",
+  "url": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/tag/v0.9.33-netplay-r41",
+  "apk": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r41/shinjuku_netplay_r41.apk",
+  "apk2": "https://ghfast.top/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r41/shinjuku_netplay_r41.apk",
+  "notes": "修复在线更新下载速度衰减卡死：32分片双源并下，卡死自动换源重下、断点续下。"
 }
