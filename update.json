@@ -1,10 +1,13 @@
 {
-  "version": 43,
-  "name": "r43",
-  "url": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/tag/v0.9.33-netplay-r43",
-  "apk": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r43/shinjuku_netplay_r43.apk",
-  "apk2": "https://ghfast.top/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r43/shinjuku_netplay_r43.apk",
+  "version": 44,
+  "name": "r44",
+  "url": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/tag/v0.9.33-netplay-r44",
+  "apk": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r44/shinjuku_netplay_r44.apk",
+  "apk2": "https://ghfast.top/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r44/shinjuku_netplay_r44.apk",
+  "apk3": "https://gh-proxy.com/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r44/shinjuku_netplay_r44.apk",
+  "apk4": "https://ghproxy.net/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r44/shinjuku_netplay_r44.apk",
   "notes": [
-    "修复局域网客机（P2）按键显示房主角色技能且点了没反应：按键改按自己角色生成"
+    "在线更新下载提速：16 连接四源并下、细流卡死自动换源",
+    "设置页新增手动「检查更新」，检查地址加备用"
   ]
 }
