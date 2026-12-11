@@ -1,10 +1,10 @@
 {
-  "version": 46,
-  "name": "r46",
-  "url": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/tag/v0.9.33-netplay-r46",
-  "apk": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r46/shinjuku_netplay_r46.apk",
-  "apk2": "https://ghfast.top/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r46/shinjuku_netplay_r46.apk",
-  "apk3": "https://gh-proxy.com/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r46/shinjuku_netplay_r46.apk",
-  "apk4": "https://ghproxy.net/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r46/shinjuku_netplay_r46.apk",
-  "notes": "修复游戏内更新点「安装」弹不出安装界面。首次点安装若提示不允许，请允许本应用「安装未知应用」后回来再点安装。"
+  "version": 47,
+  "name": "r47",
+  "url": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/tag/v0.9.33-netplay-r47",
+  "apk": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r47/shinjuku_netplay_r47.apk",
+  "apk2": "https://ghfast.top/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r47/shinjuku_netplay_r47.apk",
+  "apk3": "https://gh-proxy.com/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r47/shinjuku_netplay_r47.apk",
+  "apk4": "https://ghproxy.net/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r47/shinjuku_netplay_r47.apk",
+  "notes": "触屏技能键改回松手出招，技能组合恢复（点按/滑动组合/滑出取消）。"
 }
