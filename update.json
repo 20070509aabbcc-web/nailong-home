@@ -1,10 +1,10 @@
 {
-  "version": 47,
-  "name": "r47",
-  "url": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/tag/v0.9.33-netplay-r47",
-  "apk": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r47/shinjuku_netplay_r47.apk",
-  "apk2": "https://ghfast.top/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r47/shinjuku_netplay_r47.apk",
-  "apk3": "https://gh-proxy.com/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r47/shinjuku_netplay_r47.apk",
-  "apk4": "https://ghproxy.net/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r47/shinjuku_netplay_r47.apk",
-  "notes": "触屏技能键改回松手出招，技能组合恢复（点按/滑动组合/滑出取消）。"
+  "version": 48,
+  "name": "r48",
+  "url": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/tag/v0.9.33-netplay-r48",
+  "apk": "https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r48/shinjuku_netplay_r48.apk",
+  "apk2": "https://ghfast.top/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r48/shinjuku_netplay_r48.apk",
+  "apk3": "https://gh-proxy.com/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r48/shinjuku_netplay_r48.apk",
+  "apk4": "https://ghproxy.net/https://github.com/20070509aabbcc-web/shinjuku-netplay/releases/download/v0.9.33-netplay-r48/shinjuku_netplay_r48.apk",
+  "notes": "修复更新下载 HTTP 429 失败：限流源冷却退避、并发自适应降低；下载断点续传，失败/取消后重试只补缺失分片，不再从头下。"
 }
